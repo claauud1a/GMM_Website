@@ -18,7 +18,7 @@ a purchase.
 ## Project Showcase
 
 - [Watch Project Demonstration](https://drive.google.com/file/d/1WguCF_Atw77Qc3seRSFh0ANlod01__V3/view?usp=drive_link)
-- [View Final PowerPoint Presentation](https://docs.google.com/presentation/d/17NV8VgRqLYQZ_kSwedc2vT4VjPU6h7lo/edit?usp=drive_link&ouid=103609973196267274413&rtpof=true&sd=true)
+- [View Final PowerPoint Presentation]([https://docs.google.com/presentation/d/17NV8VgRqLYQZ_kSwedc2vT4VjPU6h7lo/edit?usp=drive_link&ouid=103609973196267274413&rtpof=true&sd=true](https://drive.google.com/file/d/1h9nMEnfGRy10pNHGl3pCZLiIsPRU1YHn/view?usp=drive_link))
 
 ## Key Features
 
